@@ -1,0 +1,14 @@
+{
+  "status": "fallback",
+  "groups": {
+    "ІТ-команда": [
+      { "name": "Олександр Коваленко", "role": "Backend-розробник", "city": "Вінниця", "email": "o.kovalenko@example.com" },
+      { "name": "Марія Бондаренко", "role": "Frontend-розробниця", "city": "Київ", "email": "m.bondarenko@example.com" },
+      { "name": "Дмитро Шевченко", "role": "DevOps-інженер", "city": "Львів", "email": "d.shevchenko@example.com" }
+    ],
+    "Тестування": [
+      { "name": "Ірина Мельник", "role": "QA-інженерка", "city": "Вінниця", "email": "i.melnyk@example.com" },
+      { "name": "Богдан Ткаченко", "role": "Системний аналітик", "city": "Бердичів", "email": "b.tkachenko@example.com" }
+    ]
+  }
+}

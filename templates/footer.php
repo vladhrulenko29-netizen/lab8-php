@@ -1,0 +1,1 @@
+</main><footer class="site-footer"><p>ВНТУ, ФІІТА, гр. 2КН-26Б, Хруленко Владислав — ЛР №8 (REST API / JSON)</p></footer></body></html>
